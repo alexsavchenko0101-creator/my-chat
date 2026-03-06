@@ -1,0 +1,45 @@
+[
+  {
+    "from": "ebaka",
+    "to": "batya",
+    "text": "afaf",
+    "time": "20:40",
+    "room": "batya_ebaka"
+  },
+  {
+    "id": "1772732963950",
+    "from": "batya",
+    "to": "ebaka",
+    "text": "ghb",
+    "time": "20:49",
+    "room": "batya_ebaka",
+    "edited": true
+  },
+  {
+    "id": "1772733918401",
+    "from": "ebaka",
+    "to": "batya",
+    "text": "afa",
+    "time": "21:05",
+    "room": "batya_ebaka",
+    "edited": false
+  },
+  {
+    "id": "1772733924115",
+    "from": "ebaka",
+    "to": "batya",
+    "text": "afa",
+    "time": "21:05",
+    "room": "batya_ebaka",
+    "edited": true
+  },
+  {
+    "id": "1772733974353",
+    "from": "ebaka",
+    "to": "batya",
+    "text": "afafйкйа сйайссййсацсац",
+    "time": "21:06",
+    "room": "batya_ebaka",
+    "edited": true
+  }
+]

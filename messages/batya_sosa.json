@@ -1,0 +1,165 @@
+[
+  {
+    "id": "1772733026047",
+    "from": "batya",
+    "to": "sosa",
+    "text": "afaf",
+    "time": "20:50",
+    "room": "batya_sosa"
+  },
+  {
+    "id": "1772734003655",
+    "from": "sosa",
+    "to": "batya",
+    "text": "фа",
+    "time": "21:06",
+    "room": "batya_sosa",
+    "edited": true
+  },
+  {
+    "id": "1772734215832",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:10",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734369976",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:12",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734632195",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:17",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734644651",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:17",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734743307",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:19",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": 1772744735521,
+    "from": "sosa",
+    "to": "batya",
+    "text": "fafaf",
+    "time": "00:05",
+    "room": "batya_sosa"
+  },
+  {
+    "id": 1772744749663,
+    "from": "sosa",
+    "to": "batya",
+    "text": "http://localhost:3000/?v",
+    "time": "00:05",
+    "room": "batya_sosa"
+  },
+  {
+    "id": 1772745006207,
+    "from": "sosa",
+    "to": "batya",
+    "text": "fafaf",
+    "time": "00:10",
+    "room": "batya_sosa"
+  },
+  {
+    "id": 1772745159615,
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "00:12",
+    "room": "batya_sosa"
+  },
+  {
+    "id": 1772745265674,
+    "from": "sosa",
+    "to": "batya",
+    "text": "fafa",
+    "time": "00:14",
+    "room": "batya_sosa"
+  },
+  {
+    "id": 1772746322383,
+    "from": "sosa",
+    "to": "batya",
+    "text": "adad",
+    "time": "00:32",
+    "room": "batya_sosa"
+  },
+  {
+    "id": 1772746556761,
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "00:35",
+    "room": "batya_sosa"
+  },
+  {
+    "id": 1772753714680,
+    "from": "sosa",
+    "to": "batya",
+    "text": "af",
+    "time": "02:35",
+    "room": "batya_sosa",
+    "reactions": {}
+  },
+  {
+    "id": 1772754367412,
+    "from": "sosa",
+    "to": "batya",
+    "text": "😎",
+    "time": "02:46",
+    "room": "batya_sosa",
+    "reactions": {}
+  },
+  {
+    "id": 1772754369168,
+    "from": "sosa",
+    "to": "batya",
+    "text": "🙌",
+    "time": "02:46",
+    "room": "batya_sosa",
+    "reactions": {}
+  },
+  {
+    "id": 1772754372313,
+    "from": "sosa",
+    "to": "batya",
+    "text": "😎",
+    "time": "02:46",
+    "room": "batya_sosa",
+    "reactions": {}
+  },
+  {
+    "id": 1772754388011,
+    "from": "sosa",
+    "to": "batya",
+    "text": "👍",
+    "time": "02:46",
+    "room": "batya_sosa",
+    "reactions": {}
+  }
+]

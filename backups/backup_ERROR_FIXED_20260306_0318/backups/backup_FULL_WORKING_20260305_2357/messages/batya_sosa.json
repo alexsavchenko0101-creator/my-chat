@@ -1,0 +1,64 @@
+[
+  {
+    "id": "1772733026047",
+    "from": "batya",
+    "to": "sosa",
+    "text": "afaf",
+    "time": "20:50",
+    "room": "batya_sosa"
+  },
+  {
+    "id": "1772734003655",
+    "from": "sosa",
+    "to": "batya",
+    "text": "фа",
+    "time": "21:06",
+    "room": "batya_sosa",
+    "edited": true
+  },
+  {
+    "id": "1772734215832",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:10",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734369976",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:12",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734632195",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:17",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734644651",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:17",
+    "room": "batya_sosa",
+    "edited": false
+  },
+  {
+    "id": "1772734743307",
+    "from": "sosa",
+    "to": "batya",
+    "text": "afaf",
+    "time": "21:19",
+    "room": "batya_sosa",
+    "edited": false
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1772737709689",
+    "from": "ebaka",
+    "to": "batya228",
+    "text": "привет",
+    "time": "22:08",
+    "room": "batya228_ebaka",
+    "edited": true
+  },
+  {
+    "id": "1772744328131",
+    "from": "batya228",
+    "to": "ebaka",
+    "text": "afaf",
+    "time": "23:58",
+    "room": "batya228_ebaka",
+    "edited": false
+  },
+  {
+    "id": "1772744332175",
+    "from": "batya228",
+    "to": "ebaka",
+    "text": "afaf",
+    "time": "23:58",
+    "room": "batya228_ebaka",
+    "edited": false
+  },
+  {
+    "id": 1772753596941,
+    "from": "batya228",
+    "to": "ebaka",
+    "text": "привет",
+    "time": "02:33",
+    "room": "batya228_ebaka",
+    "reactions": {}
+  }
+]

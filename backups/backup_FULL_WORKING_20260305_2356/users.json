@@ -1,0 +1,19 @@
+{
+  "batya": {
+    "password": "$2b$10$bxrIy825uE2.xolBBMESru/5FXX.6rBe53CeoDqJUOT.A2zjUQguO",
+    "username": "batya228",
+    "contacts": []
+  },
+  "ebaka": {
+    "password": "$2b$10$crtXb8Cd8oqyn6U/89Zi4eXu9sI2pjQXYtT5ZkD4sjaOmVBxdMPsq",
+    "username": null,
+    "contacts": [
+      "batya"
+    ]
+  },
+  "sosa": {
+    "password": "$2b$10$wLSL3A1c.uYO.gCbhanBnuXpR6hShfMRLYTYsRPR9c8g0eUekN3j6",
+    "username": null,
+    "contacts": []
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "batya": {
+    "password": "$2b$10$bxrIy825uE2.xolBBMESru/5FXX.6rBe53CeoDqJUOT.A2zjUQguO",
+    "username": "batya228",
+    "contacts": [
+      "ebaka",
+      "sosa"
+    ],
+    "pendingRequests": [
+      "sosa"
+    ]
+  },
+  "ebaka": {
+    "password": "$2b$10$crtXb8Cd8oqyn6U/89Zi4eXu9sI2pjQXYtT5ZkD4sjaOmVBxdMPsq",
+    "username": null,
+    "contacts": [
+      "batya"
+    ],
+    "pendingRequests": []
+  },
+  "sosa": {
+    "password": "$2b$10$wLSL3A1c.uYO.gCbhanBnuXpR6hShfMRLYTYsRPR9c8g0eUekN3j6",
+    "username": null,
+    "contacts": [],
+    "pendingRequests": [
+      "test"
+    ]
+  },
+  "batya228": {
+    "password": "$2b$10$oTdQdU8K72O1pAhQhCYtUeaiDMsSQn005lo9i6A1NWi.3bloLOwlW",
+    "username": "diam8ndplug",
+    "contacts": [],
+    "pendingRequests": [
+      "sosa"
+    ]
+  },
+  "test": {
+    "password": "$2b$10$SZAs68GL2NMN0SrETs.LiettyUFKHBlQoaz4Yo.dOwCoy261DQUVe",
+    "username": "test",
+    "contacts": [],
+    "pendingRequests": [
+      "sosa"
+    ]
+  },
+  "one": {
+    "password": "$2b$10$ZxW144pKpeFEJ5IVWNDiuuOy7/RG3uWe1wQ/rVngVUZ.LCXzBj4v.",
+    "username": "one",
+    "contacts": [
+      "two"
+    ],
+    "pendingRequests": []
+  },
+  "two": {
+    "password": "$2b$10$Xnawvt6BRIifnRXdSvcax.SRt6hvP2MIfoBG0xR2r2IuFqI6P.UbW",
+    "username": "two",
+    "contacts": [
+      "one"
+    ],
+    "pendingRequests": []
+  }
+}
