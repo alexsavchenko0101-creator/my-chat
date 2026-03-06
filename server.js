@@ -11,11 +11,11 @@ app.use(express.json());
 app.use(express.static('public'));
 
 // Хранилища данных
-const onlineUsers = new Set();                    // онлайн-пользователи
-const users = {};                                 // username -> socket.id
-const messages = {};                              // room -> array of messages
-const contacts = {};                              // user -> array of contacts (username)
-const pendingRequests = {};                       // user -> array of pending requests
+const onlineUsers = new Set();
+const users = {};
+const messages = {};
+const contacts = {};
+const pendingRequests = {};
 let messageIdCounter = Date.now();
 
 // === Маршруты Express ===
@@ -64,18 +64,15 @@ io.on('connection', (socket) => {
     socket.emit('contacts', contacts[username] || []);
   });
 
-  // Запрос статуса пользователя
   socket.on('get user status', (targetUser) => {
     if (!targetUser) return;
     const isOnline = onlineUsers.has(targetUser);
-    console.log(`=== GET USER STATUS REQUEST === ${targetUser} → ${isOnline ? 'online' : 'offline'}`);
     socket.emit('user status', { 
       user: targetUser, 
       status: isOnline ? 'online' : 'offline' 
     });
   });
 
-  // Присоединение к приватной комнате
   socket.on('join private', (room) => {
     socket.join(room);
     if (messages[room]) {
@@ -83,7 +80,6 @@ io.on('connection', (socket) => {
     }
   });
 
-  // Отправка приватного сообщения
   socket.on('private message', (data) => {
     const { to, text } = data;
     const from = currentUsername;
@@ -104,33 +100,24 @@ io.on('connection', (socket) => {
     io.to(room).emit('private message', message);
   });
 
-  // Удаление сообщения
-  socket.on('delete message', ({ room, messageId, forAll }) => {
+  socket.on('delete message', ({ room, messageId }) => {
     if (!messages[room]) return;
     messages[room] = messages[room].filter(m => m.id !== messageId);
     io.to(room).emit('message deleted', { room, messageId });
   });
 
-  // Получение контактов
   socket.on('get contacts', () => {
     if (!currentUsername) return;
-    const userContacts = contacts[currentUsername] || [];
-    console.log(`=== SENDING CONTACTS TO ${currentUsername} ===`, userContacts);
-    socket.emit('contacts', userContacts);
+    socket.emit('contacts', contacts[currentUsername] || []);
   });
 
-  // Получение запросов на добавление
   socket.on('get pending requests', () => {
     if (!currentUsername) return;
-    const requests = pendingRequests[currentUsername] || [];
-    console.log(`=== SENDING PENDING REQUESTS TO ${currentUsername} ===`, requests);
-    socket.emit('pending requests', requests);
+    socket.emit('pending requests', pendingRequests[currentUsername] || []);
   });
 
-  // Принятие запроса
   socket.on('accept request', (requester) => {
     if (!currentUsername) return;
-    console.log(`=== ACCEPT REQUEST === ${requester} → ${currentUsername}`);
 
     if (!contacts[currentUsername]) contacts[currentUsername] = [];
     if (!contacts[requester]) contacts[requester] = [];
@@ -142,39 +129,30 @@ io.on('connection', (socket) => {
       pendingRequests[currentUsername] = pendingRequests[currentUsername].filter(r => r !== requester);
     }
 
-    // Обновляем списки у обоих
     const requesterSocket = users[requester];
-    if (requesterSocket) {
-      io.to(requesterSocket).emit('contacts', contacts[requester] || []);
-    }
+    if (requesterSocket) io.to(requesterSocket).emit('contacts', contacts[requester] || []);
     socket.emit('contacts', contacts[currentUsername] || []);
     socket.emit('pending requests', pendingRequests[currentUsername] || []);
   });
 
-  // Отклонение запроса
   socket.on('reject request', (requester) => {
     if (!currentUsername) return;
-    console.log(`=== REJECT REQUEST === ${requester} → ${currentUsername}`);
-
     if (pendingRequests[currentUsername]) {
       pendingRequests[currentUsername] = pendingRequests[currentUsername].filter(r => r !== requester);
     }
     socket.emit('pending requests', pendingRequests[currentUsername] || []);
   });
 
-  // Отключение
   socket.on('disconnect', () => {
     if (currentUsername) {
       onlineUsers.delete(currentUsername);
       delete users[currentUsername];
       io.emit('user status', { user: currentUsername, status: 'offline' });
-      console.log(`Пользователь ${currentUsername} оффлайн`);
     }
   });
 });
 
-const PORT = 3000;
-server.listen(PORT, () => {
-  console.log(`My Chat сервер запущен на http://localhost:${PORT}`);
-  console.log('Готов к работе! Контакты и чаты теперь отображаются корректно.');
+const PORT = process.env.PORT || 3000;
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`My Chat сервер запущен на порту ${PORT}`);
 });
